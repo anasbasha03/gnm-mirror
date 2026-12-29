@@ -1,0 +1,44 @@
+# GNM particle mirror settings. Every value is optional; restart after editing.
+
+[camera]
+device = 0              # number of the USB webcam: 0, 1, ...
+width = 1280
+height = 720
+fps = 30
+backend = "auto"        # auto | msmf | dshow
+mirror = true           # presentation mirroring at start (M toggles it)
+fov_degrees = 60.0      # horizontal view angle of the webcam; only a first guess, the scan measures it
+
+[tracker]
+threads = 2             # CPU threads for the precise landmark network
+answers_per_second = 5   # its highest pace; a small fast network covers the pictures in between
+max_sigma = 0.045       # reject a face when mean uncertainty exceeds this share of its size
+rotation_smooth_ms = 45
+expression_smooth_ms = 25
+language = "en"         # en | fr   on-screen calibration guidance
+
+[calibration]
+centre_degrees = 10
+side_degrees = 20
+interval_ms = 300
+min_face_fraction = 0.16   # face height / frame height
+min_brightness = 45
+max_brightness = 225
+min_sharpness = 14
+
+[render]
+width = 1366            # audience output resolution; 1280 x 720 is lighter
+height = 768
+surface_particles = 393216     # 262144 on a slower computer
+free_particles = 32768
+max_fps = 0             # pictures per second. 0 = automatic: 60 on a computer with more than 8 processor threads, else 30
+bloom = 0.55
+exposure = 1.0
+likeness = 1.0          # brows, beard, hairline and creases of the participant on the particles; 0 = plain sculpture
+audience_monitor = -1   # -1 = first external screen when present
+operator_scale = 1.0
+
+[box]                   # only for "GNM Mirror - Hologram Box.exe"
+rotate = 0              # 90, 180 or 270 when the picture lies on its side or stands on its head
+wait_seconds = 1.2      # a visitor looks at the screen this long before the scan starts
+messages = true         # one line of instructions at the bottom

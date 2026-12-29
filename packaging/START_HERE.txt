@@ -1,0 +1,79 @@
+GNM MIRROR - test version
+=========================
+
+Your face as a hologram of glowing particles that moves with you, live from your webcam.
+
+
+START
+1. Right-click the zip file, choose "Extract All", and open the extracted folder.
+   (It does not work from inside the zip. Put it in a normal folder such as Desktop or Documents.)
+2. Close other programs that use the webcam (Zoom, Teams, browser calls).
+3. Double-click "GNM Mirror.exe".
+   If Windows says "Windows protected your PC": click "More info", then "Run anyway".
+   The warning appears because this test version has no paid publisher signature.
+4. Wait for the violet cloud and "Press SPACE to scan". Press Space.
+5. Look at the screen with a relaxed face. Turn your head slowly to one side, then to the other,
+   and back to the middle. Your hologram appears after 6 to 10 seconds.
+
+
+FOR A GOOD RESULT
+- A lamp in front of you, not beside or behind you.
+- More light also makes it quicker: in a dim room a webcam takes only half as many pictures, and blurred ones.
+- One person in view, close enough that your face fills a good part of the picture.
+- Close games, video calls and other heavy programs. They take the time the program needs to follow you.
+- Hair off the face.
+- Show a few faces at the beginning (smile, open mouth, raised brows): the program learns how strongly your
+  face moves and gets more exact during the first minute.
+
+
+KEYS
+Space  scan, or scan again          V  bigger camera picture
+R      forget me, start over        M  mirror left and right
+F      full screen (Esc to leave)   D  technical numbers
+Q      quit
+
+
+HOLOGRAM BOX
+On the Windows PC of a hologram box, start "GNM Mirror - Hologram Box.exe" instead.
+- It fills the box screen, upright or wide, and needs no keyboard: whoever looks at the screen for a
+  moment is scanned, with short instructions at the bottom. Whoever steps aside and comes back within
+  8 seconds is not scanned again. After that the face is erased and it waits for the next person.
+- Webcam at face height, close to the screen. Visitors stand about 1 to 1.5 metres away, with soft light
+  on the face but not on the box.
+- Esc shows the camera picture for setting up, F goes back to the full screen, Q quits.
+- Picture lies on its side or upside down: in config.toml, under [box], set  rotate  to 90, 180 or 270.
+- Start with Windows: press Windows+R, type  shell:startup , press Enter, and put a shortcut to
+  "GNM Mirror - Hologram Box.exe" into the folder that opens.
+
+
+PRIVACY
+The camera picture and your scan stay in this computer's memory and are erased when you press R,
+scan again or quit, and 8 seconds after you leave the picture. Nothing is recorded, saved or sent anywhere. It works without internet.
+There is no sound recording.
+
+
+NEEDS
+Windows 10 or 11 (64-bit), a webcam, and a graphics driver with OpenGL 3.3 (almost any computer since 2012).
+Nothing has to be installed.
+
+
+PROBLEMS
+"camera 0 not available"   Plug the webcam in. In Windows Settings > Privacy & security > Camera, allow
+                           desktop apps. If you have several cameras, open config.toml with Notepad and
+                           change  device = 0  to  device = 1
+Slow or jerky              Close other programs and add light. If that is not enough: in config.toml change
+                           surface_particles  to 262144
+The window does not open   Extract the whole zip again and keep all files together.
+"Smart App Control"        Some new Windows 11 computers block every program without a paid signature, with no
+blocked the program        "Run anyway". Please try it on another computer.
+A file named MF.dll or     Your Windows is an "N" edition: add "Media Feature Pack" in Windows Settings under
+MFPlat.DLL is missing      Optional features, then restart.
+
+
+PLEASE TELL US
+- Does it look like you?
+- Do blinks, eye movement, smile and teeth follow you?
+- Does it hold still when you do, and keep up when you move fast?
+- Your computer model, and a photo or screenshot if something looks wrong.
+If it crashed, please also send the two files  logs\app.log  and  logs\tracker.log. They hold only words
+and numbers, no pictures; an error message may show the name of the folder you put the program in.

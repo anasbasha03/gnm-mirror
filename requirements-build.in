@@ -1,0 +1,2 @@
+# Only for building the .exe:  uv pip install --python .venv/Scripts/python.exe -r requirements-build.in
+pyinstaller

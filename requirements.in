@@ -1,0 +1,7 @@
+numpy==2.5.5
+opencv-python==5.1.0.95
+ai-edge-litert==2.5.0
+moderngl==5.13.0
+glfw==2.11.1
+pillow==13.0.0
+pytest==9.2.0

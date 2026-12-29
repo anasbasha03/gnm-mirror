@@ -1,0 +1,20 @@
+.venv/
+.python/
+models/
+reference/
+build/
+logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+.tools/
+Backup/
+runtime/
+*.exe
+GNM Mirror.zip
+
+Hologram videos/
+*.zip
+*.mp4
+look.json
+mirror/private.py
